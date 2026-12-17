@@ -1,0 +1,470 @@
+{
+  "version": {
+    "kind": "number",
+    "integer": true,
+    "min": 6,
+    "max": 6,
+    "default": 6
+  },
+  "sidebar.show": {
+    "kind": "boolean",
+    "default": true
+  },
+  "sidebar.sessionTokens": {
+    "kind": "boolean",
+    "default": true
+  },
+  "sidebar.runsOut": {
+    "kind": "boolean",
+    "default": true
+  },
+  "sidebar.hidden": {
+    "kind": "strings",
+    "default": []
+  },
+  "sidebar.providerOrder": {
+    "kind": "strings",
+    "default": []
+  },
+  "sidebar.rowOrder": {
+    "kind": "rowOrder",
+    "default": {}
+  },
+  "sidebar.names": {
+    "kind": "names",
+    "default": {}
+  },
+  "collapsed.show": {
+    "kind": "boolean",
+    "default": true
+  },
+  "collapsed.runsOut": {
+    "kind": "boolean",
+    "default": false
+  },
+  "collapsed.hidden": {
+    "kind": "strings",
+    "default": []
+  },
+  "collapsed.providerOrder": {
+    "kind": "strings",
+    "default": []
+  },
+  "collapsed.rowOrder": {
+    "kind": "rowOrder",
+    "default": {}
+  },
+  "collapsed.window": {
+    "kind": "window",
+    "default": {}
+  },
+  "statusLine.show": {
+    "kind": "boolean",
+    "default": true
+  },
+  "statusLine.withSidebar": {
+    "kind": "boolean",
+    "default": false
+  },
+  "statusLine.withSidePanel": {
+    "kind": "boolean",
+    "default": true
+  },
+  "statusLine.composerPill": {
+    "kind": "boolean",
+    "default": true
+  },
+  "statusLine.runsOut": {
+    "kind": "boolean",
+    "default": false
+  },
+  "statusLine.hidden": {
+    "kind": "strings",
+    "default": []
+  },
+  "statusLine.providerOrder": {
+    "kind": "strings",
+    "default": []
+  },
+  "statusLine.rowOrder": {
+    "kind": "rowOrder",
+    "default": {}
+  },
+  "statusLine.window": {
+    "kind": "window",
+    "default": {}
+  },
+  "statusLine.detail": {
+    "kind": "choice",
+    "values": [
+      "auto",
+      "one",
+      "full",
+      "bar",
+      "reset",
+      "numbers"
+    ],
+    "default": "auto"
+  },
+  "statusLine.width": {
+    "kind": "number",
+    "integer": true,
+    "min": 0,
+    "max": 1000,
+    "default": 0
+  },
+  "statusLine.autoScrollSeconds": {
+    "kind": "number",
+    "integer": true,
+    "min": 0,
+    "max": 600,
+    "default": 0
+  },
+  "statusLine.home": {
+    "kind": "boolean",
+    "default": false
+  },
+  "toast.show": {
+    "kind": "boolean",
+    "default": true
+  },
+  "toast.runsOut": {
+    "kind": "boolean",
+    "default": true
+  },
+  "toast.hidden": {
+    "kind": "strings",
+    "default": []
+  },
+  "toast.providerOrder": {
+    "kind": "strings",
+    "default": []
+  },
+  "toast.rowOrder": {
+    "kind": "rowOrder",
+    "default": {}
+  },
+  "toast.names": {
+    "kind": "names",
+    "default": {}
+  },
+  "toast.afterReply": {
+    "kind": "choice",
+    "values": [
+      "off",
+      "always",
+      "low"
+    ],
+    "default": "low"
+  },
+  "toast.afterQuestion": {
+    "kind": "boolean",
+    "default": false
+  },
+  "toast.afterCompaction": {
+    "kind": "boolean",
+    "default": true
+  },
+  "toast.whenAllFail": {
+    "kind": "boolean",
+    "default": true
+  },
+  "toast.resetNotice": {
+    "kind": "choice",
+    "values": [
+      "off",
+      "weekly",
+      "all"
+    ],
+    "default": "off"
+  },
+  "toast.layout": {
+    "kind": "choice",
+    "values": [
+      "grouped",
+      "detailed"
+    ],
+    "default": "grouped"
+  },
+  "toast.seconds": {
+    "kind": "number",
+    "integer": true,
+    "min": 1,
+    "max": 120,
+    "default": 9
+  },
+  "toast.sessionTokens": {
+    "kind": "boolean",
+    "default": true
+  },
+  "colors.good": {
+    "kind": "color"
+  },
+  "colors.warning": {
+    "kind": "color"
+  },
+  "colors.low": {
+    "kind": "color"
+  },
+  "colors.empty": {
+    "kind": "color"
+  },
+  "colors.title": {
+    "kind": "color"
+  },
+  "colors.provider": {
+    "kind": "color"
+  },
+  "colors.account": {
+    "kind": "color"
+  },
+  "colors.label": {
+    "kind": "color"
+  },
+  "colors.percent": {
+    "kind": "color"
+  },
+  "colors.reset": {
+    "kind": "color"
+  },
+  "colors.value": {
+    "kind": "color"
+  },
+  "colors.error": {
+    "kind": "color"
+  },
+  "colors.statusName": {
+    "kind": "color"
+  },
+  "colors.separator": {
+    "kind": "color"
+  },
+  "colors.arrows": {
+    "kind": "color"
+  },
+  "colors.levelBy": {
+    "kind": "choice",
+    "values": [
+      "left",
+      "pace"
+    ],
+    "default": "left"
+  },
+  "colors.warningBelow": {
+    "kind": "number",
+    "integer": true,
+    "min": 0,
+    "max": 100,
+    "default": 50
+  },
+  "colors.lowBelow": {
+    "kind": "number",
+    "integer": true,
+    "min": 0,
+    "max": 100,
+    "default": 20
+  },
+  "layout.bar": {
+    "kind": "choice",
+    "values": [
+      "blocks",
+      "shades",
+      "line",
+      "squares",
+      "dots",
+      "none"
+    ],
+    "default": "blocks"
+  },
+  "layout.barWidth": {
+    "kind": "number",
+    "integer": true,
+    "min": 1,
+    "max": 30,
+    "word": "fill",
+    "default": "fill"
+  },
+  "layout.evenUse": {
+    "kind": "boolean",
+    "default": true
+  },
+  "layout.indent": {
+    "kind": "number",
+    "integer": true,
+    "min": 0,
+    "max": 4,
+    "default": 1
+  },
+  "layout.labelWidth": {
+    "kind": "number",
+    "integer": true,
+    "min": 3,
+    "max": 20,
+    "default": 8
+  },
+  "layout.providerGap": {
+    "kind": "number",
+    "integer": true,
+    "min": 0,
+    "max": 2,
+    "default": 1
+  },
+  "layout.separator": {
+    "kind": "separator",
+    "maxLength": 5,
+    "default": " · "
+  },
+  "words.percent": {
+    "kind": "choice",
+    "values": [
+      "left",
+      "remaining",
+      "bare",
+      "used"
+    ],
+    "default": "left"
+  },
+  "words.reset": {
+    "kind": "choice",
+    "values": [
+      "smart",
+      "exact",
+      "compact",
+      "short",
+      "decimal",
+      "percent"
+    ],
+    "default": "smart"
+  },
+  "words.resetDecimals": {
+    "kind": "number",
+    "integer": true,
+    "min": 0,
+    "max": 4,
+    "default": 1
+  },
+  "words.rowNames": {
+    "kind": "choice",
+    "values": [
+      "short",
+      "full"
+    ],
+    "default": "short"
+  },
+  "words.detail": {
+    "kind": "choice",
+    "values": [
+      "summary",
+      "detailed"
+    ],
+    "default": "summary"
+  },
+  "words.onlyCurrentModel": {
+    "kind": "boolean",
+    "default": false
+  },
+  "words.sessionTokens": {
+    "kind": "choice",
+    "values": [
+      "current",
+      "tree"
+    ],
+    "default": "current"
+  },
+  "providers.off": {
+    "kind": "providers",
+    "default": []
+  },
+  "providers.custom": {
+    "kind": "customProviders",
+    "default": [],
+    "fileOnly": true
+  },
+  "providers.anthropic.binaryPath": {
+    "kind": "path",
+    "allowCommand": true,
+    "default": "claude",
+    "fileOnly": true
+  },
+  "providers.cursor.plan": {
+    "kind": "choice",
+    "values": [
+      "none",
+      "pro",
+      "pro-plus",
+      "ultra"
+    ],
+    "default": "none"
+  },
+  "providers.cursor.includedApiUsd": {
+    "kind": "number",
+    "integer": false,
+    "above": 0,
+    "nullable": true,
+    "default": null
+  },
+  "providers.cursor.billingCycleStartDay": {
+    "kind": "number",
+    "integer": true,
+    "min": 1,
+    "max": 28,
+    "nullable": true,
+    "default": null
+  },
+  "providers.opencode.monthlyLimitUsd": {
+    "kind": "number",
+    "integer": false,
+    "above": 0,
+    "nullable": true,
+    "default": null
+  },
+  "providers.checking.minIntervalMs": {
+    "kind": "number",
+    "integer": false,
+    "above": 0,
+    "default": 300000
+  },
+  "providers.checking.requestTimeoutMs": {
+    "kind": "number",
+    "integer": false,
+    "above": 0,
+    "default": 5000
+  },
+  "providers.checking.waitForQuotaReset": {
+    "kind": "boolean",
+    "default": true
+  },
+  "providers.pricing.source": {
+    "kind": "choice",
+    "values": [
+      "auto",
+      "bundled",
+      "runtime"
+    ],
+    "default": "auto"
+  },
+  "providers.pricing.autoRefreshDays": {
+    "kind": "number",
+    "integer": true,
+    "min": 1,
+    "default": 7
+  },
+  "system.exportFile": {
+    "kind": "boolean",
+    "default": false
+  },
+  "system.exportPath": {
+    "kind": "path",
+    "allowEmpty": true,
+    "default": "",
+    "fileOnly": true
+  },
+  "system.telemetry": {
+    "kind": "boolean",
+    "default": false
+  },
+  "system.oldCommands": {
+    "kind": "boolean",
+    "default": true
+  }
+}

@@ -1,0 +1,10 @@
+id = "quota-desktop"
+name = "Quota · Desktop"
+version = "1.1.0"
+contract = "1.21"
+description = "Limits, forecasts, cost, token usage and settings for the local OpenCode Quota server."
+capabilities = ["server-write"]
+
+[[stores]]
+name = "panel"
+scope = "global"
